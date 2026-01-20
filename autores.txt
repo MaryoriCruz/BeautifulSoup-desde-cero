@@ -1,0 +1,10 @@
+Número de citas por autor
+--------------------------
+Albert Einstein: 3 cita(s)
+J.K. Rowling: 1 cita(s)
+Jane Austen: 1 cita(s)
+Marilyn Monroe: 1 cita(s)
+André Gide: 1 cita(s)
+Thomas A. Edison: 1 cita(s)
+Eleanor Roosevelt: 1 cita(s)
+Steve Martin: 1 cita(s)
